@@ -1,0 +1,6 @@
+{
+  "name": "Filosso Taxonomía",
+  "description": "Taxonomía creativa de formatos de contenido para marcas de moda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
